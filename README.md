@@ -17,3 +17,5 @@ Name: Carlos Miguel U. Santiano | Section: 9405-AY226
 - **AI use:** Claude (Anthropic): drafting the notebook code and Markdown text, explaining CRISP-DM, a step-by-step guide, and a README draft.
   <img width="1121" height="266" alt="image" src="https://github.com/user-attachments/assets/6f5f4edd-df73-4488-af7c-d474be3b3d0d" />
 
+Lab 3
+Notebook: Lab3_LastName.ipynb — Practiced Python variables, conditionals, loops, lists/dictionaries, CSV/text file I/O, and debugging AI-generated code with manual test verification.
